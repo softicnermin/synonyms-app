@@ -1,2 +1,43 @@
-export const regExp = undefined;
-export const list = undefined;
+export const regExp = /Trident\/[78]\.0|Edge?\/(15[4-9]|1[6-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|Firefox\/(15[7-9]|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Chrom(ium|e)\/(109|1[1-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Maci.+ Version\/(26\.([6-9]|\d{2,})|(2[7-9]|[3-9]\d|\d{3,})\.\d+)([,.]\d+|)( Mobile\/\w+|) Safari\/|Chrome.+OPR\/(14\d|1[5-9]\d|[2-9]\d{2}|\d{4,})\.\d+\.\d+|(CPU[ +]OS|iPhone[ +]OS|CPU[ +]iPhone|CPU IPhone OS|CPU iPad OS)[ +]+(18[._]([5-9]|\d{2,})|(19|[2-9]\d|\d{3,})[._]\d+)([._]\d+|)|Opera Mini|Android:?[ /-](15[89]|1[6-9]\d|[2-9]\d{2}|\d{4,})(\.\d+|)(\.\d+|)|(Black[Bb]er{2}y|B{2}10).+Version\/([1-9]\d|\d{3,})\.\d+\.\d+|Mobile Safari.+OPR\/([89]\d|\d{3,})\.\d+\.\d+|Android.+Firefox\/(16[1-9]|1[7-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|Android.+Chrom(ium|e)\/(15[89]|1[6-9]\d|[2-9]\d{2}|\d{4,})\.\d+(\.\d+|)|IEMobile[ /](1[1-9]|[2-9]\d|\d{3,})\.\d+|Android.+(UC? ?Browser|UCWEB|U3)[ /]?(15\.([5-9]|\d{2,})|(1[6-9]|[2-9]\d|\d{3,})\.\d+)\.\d+|SamsungBrowser\/([3-9]\d|\d{3,})\.\d+|Android.+MQ{2}Browser\/(14(\.(9|\d{2,})|)|(1[5-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|baidubrowser[\s/](13(\.(5[2-9]|[6-9]\d|\d{3,})|)|(1[4-9]|[2-9]\d|\d{3,})(\.\d+|))(\.\d+|)|K[Aa][Ii]OS\/(3\.\d+|([4-9]|\d{2,})\.\d+)(\.\d+|)/;
+export const list = {
+  "browsers": [
+    "and_chr 158",
+    "and_ff 161",
+    "and_qq 14.9",
+    "and_uc 15.5",
+    "android 158",
+    "baidu 13.52",
+    "bb 10",
+    "chrome 158",
+    "chrome 156",
+    "chrome 155",
+    "chrome 154",
+    "chrome 153",
+    "chrome 152",
+    "chrome 151",
+    "chrome 146",
+    "chrome 109",
+    "edge 157",
+    "edge 156",
+    "edge 155",
+    "edge 154",
+    "firefox 161",
+    "firefox 158",
+    "firefox 157",
+    "ie 11",
+    "ie_mob 11",
+    "ios_saf 27.2",
+    "ios_saf 27.0",
+    "ios_saf 26.6",
+    "ios_saf 26.5",
+    "ios_saf 18.5-18.7",
+    "kaios 3.0-3.1",
+    "op_mini all",
+    "op_mob 80",
+    "opera 140",
+    "safari 27.2",
+    "safari 26.6",
+    "samsung 31",
+    "samsung 30"
+  ]
+};
